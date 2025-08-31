@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños, Hamstercito 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Feliz cumpleaños, Hamstercito hermoso 💖</h1>
+    <nav>
+      <a href="#galeria">Galería</a>
+      <a href="#poema">Poema</a>
+      <a href="#sorpresa">Sorpresa</a>
+    </nav>
+  </header>
+
+  <section id="galeria">
+    <h2>🌸 Galería de ternura</h2>
+<div class="imagenes">
+  <img src="img/imagen1.png" alt="imagen1">
+  <img src="img/snoopy_1.png" alt="Snoopy 1">
+  <img src="img/snoopy_2.png" alt="Snoopy 2">
+</div>
+  </section>
+
+ <section id="poema">
+  <h2>📝 Un poema para ti</h2>
+  <div class="poema">
+    <p>
+      ✨✨Tu luz me guía como estrella en la noche,<br>
+      cada latido tuyo es mi norte y mi derroche.<br>
+      En cada palabra, en cada mirada,<br>
+      florece el amor que nunca se acaba✨✨.
+    </p>
+  </div>
+</section>
+
+  <section id="sorpresa">
+    <h2>🎁 Sorpresa</h2>
+    <button id="revelar">Haz clic si te atreves 💌</button>
+    <p id="mensaje" style="display:none;">No importa la distancia, mi amor por ti siempre está cerca. Feliz cumpleaños, mi niña hermosa.</p>
+  </section>
+
+  <footer>
+    <p>Hecho con amor por Axel 💻❤️</p>
+  </footer>
+
+  <script>
+    document.getElementById("revelar").onclick = function() {
+      document.getElementById("mensaje").style.display = "block";
+    };
+  </script>
+</body>
+</html>
